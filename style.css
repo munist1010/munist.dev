@@ -1,0 +1,66 @@
+
+body {
+  font-family: sans-serif;
+  color: #836583;
+  font-size: 16px;
+}
+
+div {
+  display: block;
+  unicode-bidi: isolate;
+}
+
+div.content {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+  padding-left: 10px;
+  padding-right: 10px;
+  overflow: hidden;
+}
+
+p, li {
+  font-size: 16px;
+  line-height: 1.5em;
+}
+
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+}
+
+a {
+  background-color: transparent;
+}
+
+aside {
+  display: block;
+  float: left;
+  width: 50%;
+  max-width: 250px;
+}
+
+.portrait-image {
+  margin: 5px;
+  width: 220px;
+  height: 256px;
+  display: inline-block;
+  background-size: cover;
+}
+
+@media (min-width: 560px) and (max-width: 799px) {
+  div.content {
+    margin-left: 5%;
+    margin-right: 5%
+  }
+}
+
+@media (min-width: 800px) {
+  div.content {
+    width: 768px;
+  }
+}
